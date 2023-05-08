@@ -61,7 +61,24 @@ Issue/feature branches are created from the develop branch and are used to imple
 
 Once the work on the issue/feature is complete, the developer should create a pull request to merge the changes back into the develop branch. The pull request should be reviewed and approved by at least one other team member before being merged.
 
+### To create a pull request:
+
+Issue/feature branches are merged back into the develop branch using a pull request. To create a pull request for an issue branch merge, follow these steps:
+
+1. Navigate to the GitHub repository and switch to the branch you want to merge.
+2. Click on the "New pull request" button.
+3. Select the target branch, which should be the develop branch.
+4. Review the changes in the pull request, making sure that they only include the changes related to the issue or feature being addressed.
+5. Add a clear and descriptive title to the pull request that summarizes the changes being made.
+6. Write a detailed description of the changes, including any necessary context or explanation.
+7. Add any relevant labels, such as "bug fix" or "feature".
+8. Assign the pull request to a team member who will review and approve the changes.
+9. Wait for the review and approval of the pull request before merging the changes into the develop branch.
+
+Once the pull request is approved, the changes will be merged into the develop branch and the issue/feature branch can be safely deleted.
+
 ## Additional Resources
 
 - [*Github Docs: Creating an issue*](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 - [*Github Docs: Creating a branch to work on an issue*](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue)
+- [*Github Docs: Creating a pull request*](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
