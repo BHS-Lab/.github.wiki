@@ -1,4 +1,9 @@
+## Purpose
+
 This document outlines the recommended Git branching strategy for projects within BHSL. This strategy is defined by 3 central branch types including the main branch, the develop branch, and issue/feature branches. This strategy ensures that code changes are reviewed and merged seamlessly into the main codebase while maintaining a clear version history.
+
+### Before you continue
+The guide below is intended for those that are already familiar with basic Git and Github principles. If you are new to Github, please review the [Github Flow](https://docs.github.com/en/get-started/quickstart/github-flow) and the rest of the documentation in [Github's Quickstart guide](https://docs.github.com/en/get-started/quickstart/hello-world) before you continue to read.
 
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'theme': 'default' , 'themeVariables': {
