@@ -40,4 +40,5 @@ To create a patch release on GitHub, follow these steps:
 
 - For more information on Semantic Versioning, please review the [semver.org](https://semver.org/) website.
 - [*Github Docs: Managing releases in a repository*](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+- Free Self-Paced Course on: [*Create a release based workflow*](https://github.com/skills/release-based-workflow)
 
