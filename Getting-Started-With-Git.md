@@ -286,6 +286,25 @@ Hi Vlad! You've successfully authenticated, but GitHub does not provide shell ac
 
 Good! This output confirms that the SSH key works as intended. We are now ready to push our work to the remote repository.
 
+> ## SSH Agent
+> 
+> Sometimes our operating system may not automatically handle our generated ssh key. A workaround solution is to activate what is known as the SSH Agent,  a secure shell key manager that will take care of remotely logging into Github for us. 
+>
+> ```bash
+> # start the ssh-agent in the background
+> $ eval "$(ssh-agent -s)"
+> > Agent pid 59566
+> ```
+> 
+> ```bash
+> # give ssh-agent the path to your public key
+> # make sure to replace 'netID' with the username you use to log into your computer (e.g., vdracula)
+> ssh-add /c/Users/netID/.ssh/id_ed25519
+> ```
+>
+> [More Information on This Topic](https://docs.github.com/en/authentication/troubleshooting-ssh/error-permission-denied-publickey#make-sure-you-have-a-key-that-is-being-used)
+
+
 > ## Proxy
 >
 > If the network you are connected to uses a proxy, there is a chance that your
